@@ -1,4 +1,4 @@
-# DeepFakeShield
+# [<img src="https://deepfakeshield.online/icon.svg?icon.29_lrv_8mu64o.svg" width="32" height="32" alt=""> DeepFakeShield](https://deepfakeshield.online/)
 
 **Check photos and videos for signs of deepfake manipulation, or run a face liveness check in your browser.**
 
