@@ -4,12 +4,12 @@
 
 [Open DeepFakeShield](https://deepfakeshield.online/) · [Pricing](https://deepfakeshield.online/pricing/) · [API reference](https://deepfakeshield.online/deepfake-detection-api/docs/) · [Support](https://deepfakeshield.online/contact/)
 
+## <img src="https://deepfakeshield.online/icon.svg?icon.29_lrv_8mu64o.svg" width="24" height="24" alt=""> DeepFakeShield Face Liveness
+
 > [!TIP]
-> **Add face liveness checks to your app with DeepFakeShield**
->
 > Run face liveness checks from your backend with a hosted API. Start with an API credit pack and integrate without purchasing a lifetime SDK license.
 >
-> **[Explore the Face Liveness API](https://deepfakeshield.online/deepfake-detection-api/)** · [Read the API reference](https://deepfakeshield.online/deepfake-detection-api/docs/)
+> **[Try the Face Liveness Detector](https://deepfakeshield.online/face-liveness-detector/)** · **[Face Liveness Detection API](https://deepfakeshield.online/deepfake-detection-api/)** · [API reference](https://deepfakeshield.online/deepfake-detection-api/docs/)
 
 ## Choose a tool
 
